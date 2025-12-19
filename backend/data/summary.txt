@@ -1,0 +1,6 @@
+I am a Data Scientist with 4 years of experience in Data Science. 
+My expertise includes Python programming, ML, AI engineering.
+
+Currently, I'm focused on creating a full E2E product which is deployed via AWS and enables interactions with an LLM.
+
+My background includes working in aviation.
