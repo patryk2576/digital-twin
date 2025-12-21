@@ -15,7 +15,9 @@ echo "📦 Building Lambda package..."
 cd terraform
 # New lines:
 AWS_ACCOUNT_ID=$(aws sts get-caller-identity --query Account --output text)
+echo AWS_ACCOUNT_ID
 AWS_REGION=${DEFAULT_AWS_REGION:-us-east-1}
+echo AWS_REGION
 terraform init -input=false \
   -backend-config="bucket=twin-terraform-state-${AWS_ACCOUNT_ID}" \
   -backend-config="key=${ENVIRONMENT}/terraform.tfstate" \
