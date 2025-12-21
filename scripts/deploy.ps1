@@ -21,7 +21,7 @@ terraform init -input=false `
   -backend-config="bucket=twin-terraform-state-$awsAccountId" `
   -backend-config="key=$Environment/terraform.tfstate" `
   -backend-config="region=$awsRegion" `
-  -backend-config="dynamodb_table=twin-terraform-locks" `
+  -backend-config="use_lockfile=twin-terraform-locks" `
   -backend-config="encrypt=true"
 
 if (-not (terraform workspace list | Select-String $Environment)) {
